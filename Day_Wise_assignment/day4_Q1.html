@@ -1,0 +1,73 @@
+<!-- Create a webpage with three sections using the <div> tag:
+A header section with a main heading (<h1>) and a brief welcome message.
+A middle section with a subheading (<h2>) and a short paragraph about yourself. 
+A footer section with contact information styled using Internal CSS. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Section Webpage</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* General body styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header section styling */
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* Middle section styling */
+        .middle {
+            background-color: #f2f2f2;
+            padding: 20px 40px;
+        }
+
+        /* Footer section styling */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: relative;
+            bottom: 0;
+        }
+
+        /* Optional: Add spacing between sections */
+        .middle, .footer {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1>Welcome to My Webpage</h1>
+        <p>Hello! Thank you for visiting my webpage. Enjoy your stay!</p>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="middle">
+        <h2>About Me</h2>
+        <p>Hello, my name is Nikita. I am learning web development and enjoy creating webpages using HTML, CSS, and JavaScript. I love exploring new technologies and building small projects to improve my skills.</p>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="footer">
+        <p>Contact Information: email@example.com | Phone: +123-456-7890</p>
+    </div>
+
+</body>
+</html>

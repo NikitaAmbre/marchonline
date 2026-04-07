@@ -1,0 +1,56 @@
+<!-- Develop a webpage that demonstrates the use of Font Awesome icons:
+Use the CDN link for Font Awesome.
+Add icons for Facebook, Twitter, and Instagram with proper styling (e.g.,   font size and color) using CSS. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Font Awesome Icons Example</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Internal CSS for styling icons -->
+    <style>
+        .social-icons {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .social-icons a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 40px; /* Size of the icons */
+            transition: transform 0.3s;
+        }
+
+        /* Individual colors for each icon */
+        .fa-facebook { color: #3b5998; }
+        .fa-twitter { color: #1da1f2; }
+        .fa-instagram { color: #e4405f; }
+
+        /* Hover effect */
+        .social-icons a:hover {
+            transform: scale(1.2); /* Slight zoom on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">Follow Me on Social Media</h1>
+
+    <div class="social-icons">
+        <!-- Facebook Icon -->
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+
+        <!-- Twitter Icon -->
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+
+        <!-- Instagram Icon -->
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+</body>
+</html>

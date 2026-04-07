@@ -1,0 +1,45 @@
+ <!-- Design a webpage that demonstrates the difference between Class and ID Selectors in CSS:
+Create a <div> with a class of box and style it with a green background and 10px padding.
+Create another <div> with an ID of highlight and style it with a yellow background and bold text. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class vs ID Selectors</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Class selector: .box */
+        .box {
+            background-color: green; /* Green background */
+            padding: 10px;           /* Padding inside div */
+            color: white;
+            margin-bottom: 15px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ID selector: #highlight */
+        #highlight {
+            background-color: yellow; /* Yellow background */
+            font-weight: bold;        /* Bold text */
+            padding: 10px;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Div with class "box" -->
+    <div class="box">
+        This div uses a <strong>class selector</strong>. It has a green background and 10px padding.
+    </div>
+
+    <!-- Div with ID "highlight" -->
+    <div id="highlight">
+        This div uses an <strong>ID selector</strong>. It has a yellow background and bold text.
+    </div>
+
+</body>
+</html>

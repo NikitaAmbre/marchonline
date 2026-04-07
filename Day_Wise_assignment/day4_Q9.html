@@ -1,0 +1,46 @@
+<!-- Build a webpage that combines Group Selectors and Class Selectors:
+Group <h1>, <h2>, and <p> elements using a group selector to apply common styles like text color and alignment.
+Use a class to apply additional unique styles to specific paragraphs -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group and Class Selectors Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Group selector: apply common styles to h1, h2, and p */
+        h1, h2, p {
+            color: darkblue;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Class selector: unique styling for special paragraphs */
+        .highlight {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+            background-color: #f0f8ff; /* light background for emphasis */
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Headings and paragraphs with group selector styling -->
+    <h1>Welcome to My Webpage</h1>
+    <h2>Learning CSS Selectors</h2>
+
+    <p>This paragraph uses the group selector styles: dark blue text and centered alignment.</p>
+
+    <!-- Paragraph with additional unique styles using a class -->
+    <p class="highlight">This paragraph has additional styling using a class selector: green text, bold, larger font, and light background.</p>
+
+    <p>Another regular paragraph with the group selector styles applied.</p>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!-- Write a webpage to demonstrate the CSS Box Model:
+Include a <div> with content styled with padding, margin, and a border.
+Use Internal CSS to apply different colors for each area (padding, border, margin). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Container div demonstrating box model */
+        .box-model {
+            width: 250px;                 /* Content width */
+            padding: 20px;                /* Space inside the border */
+            border: 5px solid black;      /* Border thickness and color */
+            margin: 30px;                 /* Space outside the border */
+            background-color: lightgreen; /* Color for content + padding */
+            text-align: center;
+            font-family: Arial, sans-serif;
+            position: relative;
+        }
+
+        /* To visually show margin area */
+        .box-model::before {
+            content: "Margin Area";
+            position: absolute;
+            top: -25px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Optional: different colors for each part */
+        .box-model {
+            box-sizing: content-box; /* Default, so padding & border are outside content width */
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">CSS Box Model Demonstration</h1>
+
+    <!-- Box Model div -->
+    <div class="box-model">
+        Content Area (light green) <br>
+        Padding Area (inside the box)
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!-- Write an HTML file to demonstrate CSS specificity rules:
+Create a <p> element styled with:
+Element selector for text color (black).
+•	Class selector for text color (blue). 
+•	ID selector for text color (green).
+Inline styles for text color (red).
+Observe and explain which style takes precedence and why. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Element selector */
+        p {
+            color: black; /* Applies to all <p> elements */
+        }
+
+        /* Class selector */
+        .blue-text {
+            color: blue; /* Overrides element selector for elements with this class */
+        }
+
+        /* ID selector */
+        #green-text {
+            color: green; /* Overrides class and element selectors for element with this ID */
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">CSS Specificity Demonstration</h1>
+
+    <!-- Paragraph with ID, Class, Element selector, and Inline style -->
+    <p id="green-text" class="blue-text" style="color: red;">
+        This paragraph demonstrates CSS specificity rules. 
+        The text color is determined by the most specific selector.
+    </p>
+
+    <p>
+        Another paragraph using only the element selector. This text should appear black.
+    </p>
+
+</body>
+</html>

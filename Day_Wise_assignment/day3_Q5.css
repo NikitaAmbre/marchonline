@@ -1,0 +1,20 @@
+/* styles.css */
+
+/* Set background color for the whole page */
+body {
+    background-color: lightblue;
+}
+
+/* Style the h1 heading */
+h1 {
+    font-size: 36px;
+    color: darkblue;
+    font-family: Arial, sans-serif;
+}
+
+/* Style all paragraph elements */
+p {
+    font-size: 18px;
+    color: green;
+    font-family: Arial, sans-serif;
+}

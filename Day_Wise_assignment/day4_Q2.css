@@ -1,0 +1,21 @@
+/* styles.css */
+
+/* Style for the div */
+.div-container {
+    background-color: lightblue; /* Light blue background */
+    padding: 20px;               /* Padding inside the div */
+    border: 2px solid black;     /* Black border */
+    font-family: Arial, sans-serif;
+    max-width: 600px;            /* Optional: limit width */
+    margin: 20px auto;           /* Center the div on the page */
+}
+
+/* Optional styling for heading and paragraphs */
+.div-container h2 {
+    color: darkblue;
+}
+
+.div-container p {
+    color: #333;
+    line-height: 1.6;
+}

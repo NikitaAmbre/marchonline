@@ -1,0 +1,39 @@
+<!-- Create a webpage with three types of buttons (type="button", type="submit", and type="reset"):
+Use Inline CSS to style the buttons with different colors and font sizes.
+Add a JavaScript onclick event to the "Click Me" button that displays an alert. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Types Example</title>
+</head>
+<body>
+
+    <h1 style="text-align:center;">Different Types of Buttons</h1>
+
+    <!-- Button type="button" with onclick event -->
+    <button 
+        type="button" 
+        style="background-color: #4CAF50; color: white; font-size: 18px; padding: 10px 20px; margin: 10px; border: none; border-radius: 5px;"
+        onclick="alert('Hello! You clicked the button.')">
+        Click Me
+    </button>
+
+    <!-- Button type="submit" -->
+    <button 
+        type="submit" 
+        style="background-color: #008CBA; color: white; font-size: 18px; padding: 10px 20px; margin: 10px; border: none; border-radius: 5px;">
+        Submit
+    </button>
+
+    <!-- Button type="reset" -->
+    <button 
+        type="reset" 
+        style="background-color: #f44336; color: white; font-size: 18px; padding: 10px 20px; margin: 10px; border: none; border-radius: 5px;">
+        Reset
+    </button>
+
+</body>
+</html>
