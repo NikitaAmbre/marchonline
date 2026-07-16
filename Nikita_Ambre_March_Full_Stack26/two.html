@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #eee;
+            padding: 20px;
+        }
+
+        .menucard {
+            width: 1000px;
+            margin: auto;
+            border: 5px solid black;
+            background: #111;
+            color: gold;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            padding: 10px;
+            background: gold;
+            color: black;
+            border-bottom: 5px solid black;
+        }
+
+        .row {
+            display: flex;
+        }
+
+        .box {
+            width: 33.33%;
+            border: 3px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .box h2 {
+            background: black;
+            color: gold;
+            padding: 5px;
+            margin-bottom: 10px;
+            border: 2px solid gold;
+        }
+
+        .box img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border: 2px solid gold;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            color: gold;
+        }
+
+        table, td {
+            border: 1px solid gold;
+        }
+
+        th {
+            color: #fff;
+            background: black;
+            padding: 5px;
+        }
+
+        td {
+            padding: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+<div class="menucard">
+    <div class="title">MENU CARD</div>
+
+    <div class="row">
+        <!-- Pure Veg -->
+        <div class="box">
+            <h2>PURE VEG</h2>
+            <img src="img/veg.jpg">
+            <table>
+                <tr><th>Menu</th><th>Price</th></tr>
+                <tr><td>Mutter Paneer</td><td>200</td></tr>
+                <tr><td>Shahi Paneer</td><td>220</td></tr>
+                <tr><td>Kaju Masala</td><td>220</td></tr>
+                <tr><td>Palak Paneer</td><td>180</td></tr>
+                <tr><td>Veg Kolhapuri</td><td>160</td></tr>
+                <tr><td>Dal Tadka</td><td>150</td></tr>
+                <tr><td>Bhendi Fry</td><td>170</td></tr>
+            </table>
+        </div>
+
+        <!-- Breads -->
+        <div class="box">
+            <h2>BREAD'S</h2>
+            <img src="img/breads.jpg">
+            <table>
+                <tr><th>Menu</th><th>Price</th></tr>
+                <tr><td>Tanduri Roti</td><td>20</td></tr>
+                <tr><td>Lachha Paratha</td><td>30</td></tr>
+                <tr><td>Butter Naan</td><td>25</td></tr>
+                <tr><td>Roomali Roti</td><td>10</td></tr>
+                <tr><td>Aloo Paratha</td><td>50</td></tr>
+                <tr><td>Plain Naan</td><td>20</td></tr>
+                <tr><td>Garlic Naan</td><td>30</td></tr>
+            </table>
+        </div>
+
+        <!-- Non Veg -->
+        <div class="box">
+            <h2>NON-VEG</h2>
+            <img src="img/non-veg.jpg">
+            <table>
+                <tr><th>Menu</th><th>Price</th></tr>
+                <tr><td>Butter Chicken</td><td>350</td></tr>
+                <tr><td>Kadai Chicken</td><td>250</td></tr>
+                <tr><td>Chicken Curry</td><td>300</td></tr>
+                <tr><td>Fish Curry</td><td>400</td></tr>
+                <tr><td>Egg Curry</td><td>150</td></tr>
+                <tr><td>Chicken Handi</td><td>270</td></tr>
+                <tr><td>Prawns Fry</td><td>450</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Rice -->
+        <div class="box">
+            <h2>RICE</h2>
+            <img src="img/rice.jpg">
+            <table>
+                <tr><th>Menu</th><th>Price</th></tr>
+                <tr><td>Jeera Rice</td><td>130</td></tr>
+                <tr><td>Veg Pulao</td><td>130</td></tr>
+                <tr><td>Plain Rice</td><td>90</td></tr>
+                <tr><td>Biryani</td><td>150</td></tr>
+                <tr><td>Tawa Pulao</td><td>100</td></tr>
+                <tr><td>Paneer Pulao</td><td>140</td></tr>
+                <tr><td>Mutter Pulao</td><td>140</td></tr>
+            </table>
+        </div>
+
+        <!-- Chinese -->
+        <div class="box">
+            <h2>CHINESE</h2>
+            <img src="img/chainese.jpg">
+            <table>
+                <tr><th>Menu</th><th>Full</th><th>Half</th></tr>
+                <tr><td>Noodles</td><td>140</td><td>70</td></tr>
+                <tr><td>Manchurian</td><td>130</td><td>65</td></tr>
+                <tr><td>Fried Rice</td><td>100</td><td>50</td></tr>
+                <tr><td>Machew Soup</td><td>90</td><td>-</td></tr>
+                <tr><td>Schezwan Chilli</td><td>160</td><td>80</td></tr>
+                <tr><td>Schezwan Noodles</td><td>160</td><td>80</td></tr>
+                <tr><td>Chicken Manchow Soup</td><td>170</td><td>90</td></tr>
+            </table>
+        </div>
+
+        <!-- South Indian -->
+        <div class="box">
+            <h2>SOUTH INDIAN</h2>
+            <img src="img/south_indian.jpg">
+            <table>
+                <tr><th>Menu</th><th>Price</th></tr>
+                <tr><td>Plain Dosa</td><td>35</td></tr>
+                <tr><td>Masala Dosa</td><td>45</td></tr>
+                <tr><td>Vada Sambar</td><td>40</td></tr>
+                <tr><td>Idli Sambar</td><td>50</td></tr>
+                <tr><td>Pulihora</td><td>110</td></tr>
+                <tr><td>Uttapa</td><td>70</td></tr>
+                <tr><td>Onion Dosa</td><td>60</td></tr>
+            </table>
+        </div>
+    </div>
+
+</div>
+</body
+</html>

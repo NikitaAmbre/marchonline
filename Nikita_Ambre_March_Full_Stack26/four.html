@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f6;
+        }
+
+        .container{
+            width: 800px;
+            height: 500px;
+            background: #fff;
+            margin: 50px auto;
+            display: flex;
+        }
+
+        .left{
+            width: 40%;
+            background: #2874f0;
+            color: white;
+            padding: 40px;
+            position: relative;
+        }
+
+        .left h1{
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .left p{
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        .left img{
+            width: 80%;
+            position: absolute;
+            bottom: 20px;
+            left: 30px;
+        }
+
+        .right{
+            width: 60%;
+            padding: 40px;
+        }
+
+        .right input{
+            width: 100%;
+            padding: 10px 5px;
+            margin-bottom: 25px;
+            border: none;
+            border-bottom: 1px solid #878787;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .terms{
+            color: gray;
+            font-size: 12px;
+            line-height: 18px;
+            margin-bottom: 25px;
+        }
+
+        .terms a,
+        .bottom-text a{
+            text-decoration: none;
+            color: #2874f0;
+        }
+
+        .btn{
+            width: 100%;
+            padding: 12px;
+            background: #fb641b;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .bottom-text{
+            text-align: center;
+            margin-top: 120px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <h1>Login</h1>
+
+            <p>
+                Get access to your Orders,<br>
+                Wishlist and<br>
+                Recommendations
+            </p>
+
+            <img src="https://via.placeholder.com/250x150" alt="Login Image">
+        </div>
+
+        <div class="right">
+
+            <input type="text" placeholder="Enter Email/Mobile number">
+
+            <p class="terms">
+                By continuing, you agree to Flipkart's
+                <a href="#">Terms of Use</a> and
+                <a href="#">Privacy Policy</a>
+            </p>
+
+            <button type="button" class="btn">
+                Request OTP
+            </button>
+
+            <div class="bottom-text">
+                New to Flipkart?
+                <a href="#">Create an account</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+

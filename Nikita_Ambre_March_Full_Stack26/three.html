@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Controls Example</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            font-size: 14px;
+        }
+
+        .container{
+            width: 650px;
+            margin: auto;
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+
+        h2{
+            text-align: center;
+            margin-top: 0;
+        }
+
+        input, select, textarea{
+            padding: 3px;
+            margin: 3px;
+        }
+
+        .row{
+            margin-bottom: 12px;
+        }
+
+        textarea{
+            width: 250px;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Form Input Controls Example</h2>
+
+    <form>
+
+        <div class="row">
+            Name: <input type="text" placeholder="Name">
+            Password: <input type="password" placeholder="Password">
+            Email: <input type="email" placeholder="Email">
+        </div>
+
+        <div class="row">
+            Age: <input type="number" value="18" style="width:50px;">
+            Rating: <input type="range" value="50">
+            DOB: <input type="date">
+        </div>
+
+        <div class="row">
+            Time: <input type="time">
+            Image: <input type="file">
+        </div>
+
+        <div class="row">
+            Week: <input type="week">
+            Month: <input type="month">
+        </div>
+
+        <div class="row">
+            Datetime: <input type="datetime-local">
+        </div>
+
+        <div class="row">
+            URL: <input type="url" placeholder="https://">
+            Search: <input type="search" placeholder="Search">
+        </div>
+
+        <div class="row">
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <div class="row">
+            Interests:
+            <input type="checkbox"> Reading
+            <input type="checkbox" checked> Sports
+
+            Country:
+            <select>
+                <option>United States</option>
+                <option>India</option>
+                <option>UK</option>
+            </select>
+        </div>
+
+        <div class="row">
+            Message:<br>
+            <textarea placeholder="Enter your message"></textarea>
+        </div>
+
+        <div class="row">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
+```

@@ -1,156 +1,156 @@
-/* 
-    Main Logic for Headless Pizza
-    Data Management, UI Rendering, and Search Filtering
-*/
+document.addEventListener("DOMContentLoaded", () => {
 
-document.addEventListener('DOMContentLoaded', () => {
-
-    
-    // 1. Pizza Data (Matching the reference site's menu)
     const pizzaData = [
+
         {
             id: 1,
             name: "BBQ Chicken Pizza",
-            price: 16.25,
+            price: 499,
             rating: 4.6,
-            image: "https://cdn.shortpixel.ai/spai/q_lossy+w_794+h_794+to_webp+ret_img/www.mtolivepickles.com/wp-content/uploads/2024/05/ABC_MtOlive_BBQChickenPizza-1-copy_square.jpg"
+            image: "https://images.unsplash.com/photo-1513104890138-7c749659a591"
         },
+
         {
             id: 2,
             name: "Hawaiian Pizza",
-            price: 14.00,
+            price: 399,
             rating: 4.0,
-            image: "https://dinnerthendessert.com/wp-content/uploads/2024/07/Hawaiian-Pizza-1-3-1.jpg"
+            image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
         },
+
         {
             id: 3,
             name: "Vegetarian Pizza",
-            price: 13.00,
+            price: 349,
             rating: 4.2,
-            image: "https://i0.wp.com/kristineskitchenblog.com/wp-content/uploads/2024/12/veggie-pizza-recipe-09.jpg?resize=1365%2C2048&ssl=1"
+            image: "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
         },
+
         {
             id: 4,
             name: "Pepperoni Pizza",
-            price: 15.75,
+            price: 599,
             rating: 5.0,
-            image: "https://media.istockphoto.com/id/521403691/photo/hot-homemade-pepperoni-pizza.jpg?s=2048x2048&w=is&k=20&c=Ui3r4_i0tjlb-skTSB0_vlpIqUP7EnfgkPZhnaRXdx8="
+            image: "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee"
         },
+
         {
             id: 5,
             name: "Margherita Pizza",
-            price: 12.50,
+            price: 299,
             rating: 4.8,
-            image: "https://au.ooni.com/cdn/shop/articles/20220211142645-margherita-9920.jpg?v=1737368217&width=2048"
+            image: "https://images.unsplash.com/photo-1604382355076-af4b0eb60143"
         },
+
         {
             id: 6,
             name: "Onion Pizza",
-            price: 11.00,
+            price: 249,
             rating: 3.9,
-            image: "https://tuduu-prd-assets-fde-ghdcd5e6baagctam.z01.azurefd.net/recipesimages/recipe-18899.jpg?v=2"
+            image: "https://images.unsplash.com/photo-1511689660979-10d2b1aada49"
         },
+
         {
             id: 7,
             name: "Garlic Pizza",
-            price: 10.50,
+            price: 279,
             rating: 4.5,
-            image: "https://www.recipetineats.com/tachyon/2023/05/Garlic-cheese-pizza_9.jpg?resize=900%2C1125&zoom=0.72"
+            image: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002"
         },
+
         {
             id: 8,
             name: "Cheesy Pizza",
-            price: 14.25,
+            price: 449,
             rating: 4.7,
-            image: "https://5.imimg.com/data5/AP/JI/MY-6672214/cheese-pizza-1000x1000.jpg"
+            image: "https://images.unsplash.com/photo-1541745537411-b8046dc6d66c"
         }
     ];
 
-    // 2. Selectors
-    const pizzaGrid = document.getElementById('pizza-grid');
-    const searchInput = document.getElementById('pizza-search');
-    const subscribeBtn = document.getElementById('subscribe-btn');
-    const subscribeEmail = document.getElementById('subscribe-email');
+    const pizzaGrid = document.getElementById("pizza-grid");
+    const searchInput = document.getElementById("pizza-search");
 
-    // 3. Render Function
     function renderPizzas(items) {
-        // Clear grid
-        pizzaGrid.innerHTML = '';
-        
-        // Handle empty state
-        if (items.length === 0) {
+
+        pizzaGrid.innerHTML = "";
+
+        if(items.length === 0){
+
             pizzaGrid.innerHTML = `
-                <div class="no-results" style="grid-column: 1/-1; text-align: center; padding: 3rem; color: #888;">
-                    <i class="fa-solid fa-pizza-slice" style="font-size: 3rem; margin-bottom: 1rem; display: block; opacity: 0.3;"></i>
-                    <p>No pizzas found matching your search.</p>
-                </div>
+                <h3 style="grid-column:1/-1;text-align:center;">
+                    No Pizza Found 🍕
+                </h3>
             `;
             return;
         }
 
-        // Create cards
         items.forEach(pizza => {
-            const card = document.createElement('div');
-            card.classList.add('pizza-card');
-            
+
+            const card = document.createElement("div");
+
+            card.classList.add("pizza-card");
+
             card.innerHTML = `
-                <img src="${pizza.image}" alt="${pizza.name}" class="pizza-img" loading="lazy">
+                <img src="${pizza.image}" class="pizza-img">
+
                 <div class="pizza-info">
-                    <h2 class="pizza-name">${pizza.name}</h2>
+
+                    <h3 class="pizza-name">
+                        ${pizza.name}
+                    </h3>
+
                     <div class="pizza-meta">
-                        <div class="rating">
-                            <i class="fa-solid fa-star"></i>
-                            <span>${pizza.rating}</span>
-                        </div>
-                        <div class="price">
-                            $${pizza.price.toFixed(2)}
-                        </div>
+
+                        <span class="rating">
+                            ⭐ ${pizza.rating}
+                        </span>
+
+                        <span class="price">
+                            ₹${pizza.price}
+                        </span>
+
                     </div>
+
                 </div>
             `;
-            
-            // Add click event for "Detail" simulation
-            card.addEventListener('click', () => {
-                alert(`Redirecting to ${pizza.name} details...`);
+
+            card.addEventListener("click", () => {
+                alert(`${pizza.name} selected!`);
             });
 
             pizzaGrid.appendChild(card);
+
         });
     }
 
-    // 4. Initial Render
     renderPizzas(pizzaData);
 
-    // 5. Search Filtering Logic
-    searchInput.addEventListener('input', (e) => {
-        const searchTerm = e.target.value.toLowerCase().trim();
-        
-        const filteredPizzas = pizzaData.filter(pizza => 
-            pizza.name.toLowerCase().includes(searchTerm)
+    searchInput.addEventListener("input", function(){
+
+        const value = this.value.toLowerCase();
+
+        const filtered = pizzaData.filter(pizza =>
+            pizza.name.toLowerCase().includes(value)
         );
-        
-        renderPizzas(filteredPizzas);
+
+        renderPizzas(filtered);
     });
 
-    // 6. Subscribe Logic (Minor interaction)
-    subscribeBtn.addEventListener('click', () => {
+    const subscribeBtn = document.getElementById("subscribe-btn");
+    const subscribeEmail = document.getElementById("subscribe-email");
+
+    subscribeBtn.addEventListener("click", () => {
+
         const email = subscribeEmail.value.trim();
-        if (email && email.includes('@')) {
-            alert(`Thank you for subscribing, ${email.split('@')[0]}!`);
-            subscribeEmail.value = '';
-        } else {
-            alert('Please enter a valid email address.');
-        }
-    });
 
-    // 7. Sticky Header Shadow on Scroll
-    window.addEventListener('scroll', () => {
-        const header = document.getElementById('site-header');
-        if (window.scrollY > 20) {
-            header.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.08)';
-        } else {
-            header.style.boxShadow = '0 2px 15px rgba(0, 0, 0, 0.04)';
+        if(email === ""){
+            alert("Please enter email");
+            return;
         }
+
+        alert("Subscribed Successfully!");
+
+        subscribeEmail.value = "";
     });
 
 });

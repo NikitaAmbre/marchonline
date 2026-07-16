@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Layout</title>
+
+    <style>
+        body{
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e96479, #8f50c7);
+        }
+
+        .container{
+            padding: 20px;
+        }
+
+        .row{
+            display: flex;
+            margin-bottom: 80px;
+            justify-content: space-between;
+        }
+
+        .bottom-row{
+            justify-content: space-around;
+        }
+
+        .box{
+            width: 180px;
+            height: 150px;
+            padding: 5px;
+            display: flex;
+            border: 2px solid #5a2a5a;
+            background: linear-gradient(to bottom right, #f6d365, #fda085);
+        }
+
+        .inner{
+            display: flex;
+            column-gap: 5px;
+        }
+
+        .small-box{
+            width: 45px;
+            height: 45px;
+            padding: 2px;
+            font-size: 10px;
+            color: #000;
+            background: linear-gradient(to bottom, #36d1dc, #000046);
+        }
+
+        /* Alignment Classes */
+        .top-left{
+            justify-content: flex-start;
+            align-items: flex-start;
+        }
+
+        .top-center{
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .top-right{
+            justify-content: flex-end;
+            align-items: flex-start;
+        }
+
+        .bottom-left{
+            justify-content: flex-start;
+            align-items: flex-end;
+        }
+
+        .bottom-right{
+            justify-content: flex-end;
+            align-items: flex-end;
+        }
+
+        .center{
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- First Row -->
+    <div class="row">
+
+        <div class="box top-left">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box top-center">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box top-right">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box top-left">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box top-center">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box top-right">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Second Row -->
+    <div class="row bottom-row">
+
+        <div class="box center">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box bottom-left">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box center">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+        <div class="box bottom-right">
+            <div class="inner">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+                <div class="small-box">Box3</div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+

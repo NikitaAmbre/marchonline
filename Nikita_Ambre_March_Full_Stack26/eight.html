@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb ON/OFF</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        .container{
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            place-items: center;
+        }
+
+        .main{
+            text-align: center;
+        }
+
+        .bulb{
+            width: 200px;
+            height: 200px;
+            border: 3px solid black;
+            border-radius: 50%;
+            background-color: white;
+            margin-bottom: 20px;
+        }
+
+        .button-container{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .btn{
+            width: 70px;
+            height: 40px;
+            border: none;
+            background-color: wheat;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="main">
+
+        <div class="bulb" id="bulb"></div>
+
+        <div class="button-container">
+            <button class="btn" onclick="turnOn()">ON</button>
+            <button class="btn" onclick="turnOff()">OFF</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    const bulb = document.getElementById("bulb");
+
+    function turnOn() {
+        let bgColor = prompt("Enter bulb background color:");
+        bulb.style.backgroundColor = bgColor;
+    }
+
+    function turnOff() {
+        bulb.style.backgroundColor = "white";
+    }
+</script>
+
+</body>
+</html>
